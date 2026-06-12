@@ -1,0 +1,4 @@
+# Configuración local de clangd
+CompileFlags:
+  CompilationDatabase: "build"
+  Add: [-std=gnu17]

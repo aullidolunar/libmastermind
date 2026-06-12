@@ -1,0 +1,7 @@
+# lib/CMakeLists.txt
+
+set(DIR_SOURCES
+  ${CMAKE_CURRENT_SOURCE_DIR}/libMastermindEngine.c)
+
+set(LIB_SOURCES ${LIB_SOURCES} ${DIR_SOURCES} PARENT_SCOPE)
+

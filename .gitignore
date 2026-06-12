@@ -1,0 +1,7 @@
+# builders dir
+build/
+
+# caches
+.cache/
+__cmake_systeminformation/
+

@@ -1,0 +1,7 @@
+# bin/CMakeLists.txt
+
+set(DIR_SOURCES
+  ${CMAKE_CURRENT_SOURCE_DIR}/helpers.c
+  ${CMAKE_CURRENT_SOURCE_DIR}/main.c)
+
+set(BIN_SOURCES ${BIN_SOURCES} ${DIR_SOURCES} PARENT_SCOPE)
